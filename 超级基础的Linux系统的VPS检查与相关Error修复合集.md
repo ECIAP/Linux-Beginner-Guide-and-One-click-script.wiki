@@ -36,7 +36,7 @@
       
      * 一键添加swap脚本 (from:https://www.moerats.com/archives/722/)
   
-      ` wget https://raw.githubusercontent.com/ECIAP/Linux-novice-one-click-script-summary/master/swap.sh && bash swap.sh `
+            wget https://raw.githubusercontent.com/ECIAP/Linux-novice-one-click-script-summary/master/swap.sh && bash swap.sh
     
      * 运行此脚本出现 -bash: wget: command not found时
     
