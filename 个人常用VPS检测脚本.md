@@ -1,6 +1,7 @@
 ## 配置较低服务器请不要运行此页面脚本
 
-## 1.LemonBench (From:https://blog.ilemonrain.com/linux/LemonBench.html)
+## 1.LemonBench (可以检测流媒体)
+### (From:https://blog.ilemonrain.com/linux/LemonBench.html)
 
 * 快速测试
 
@@ -13,6 +14,20 @@
       curl -fsSL https://ilemonrain.com/download/shell/LemonBench.sh | bash -s full 
       或
       wget -qO- https://ilemonrain.com/download/shell/LemonBench.sh | bash -s full
+
+* 遇见-bash: wget/curl: command not found时
+
+    * wget
+
+           Debian:apt-get -y install wget
+           Ubuntu:apt-get -y install wget
+           Centos:yum -y install wget
+
+   * curl 
+
+           Debian:apt-get -y install curl
+           Ubuntu:apt-get -y install curl
+           Centos:yum -y install curl
 
 以下为20190102版本的测试项目列表! 测试内容随时可能发生变化，以实际版本为准!
 
@@ -68,3 +83,6 @@
    * 台湾Chief
 
 * Spoofer测试 (使用Caida的Spoofer)
+
+## 2.Memtester 
+### (From:https://github.com/FunctionClub/Memtester#memtester)
